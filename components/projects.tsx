@@ -55,7 +55,7 @@ const projects: Project[] = [
     impact: 'AgriOS AI demonstrates how Artificial Intelligence and modern web technologies can support smarter farming by providing data-driven recommendations and improving access to agricultural insights. It showcases practical full-stack engineering skills, AI integration, and scalable backend development while addressing real-world agricultural challenges.',
     technologies: ['Python', 'FastAPI', 'React', 'TypeScript', 'PostgreSQL', 'Machine Learning', 'TensorFlow', 'Scikit-learn', 'JWT', 'REST APIs', 'Docker', 'Git'],
     githubUrl: 'https://github.com/Thummutukuri-Pavan-Kumar/AgriOS-AI',
-    liveUrl: '#',
+    liveUrl: 'https://agri-os-ai-snowy.vercel.app',
     icon: Leaf,
     color: 'from-green-500 to-emerald-600',
     highlights: [
